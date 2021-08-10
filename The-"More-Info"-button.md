@@ -1,5 +1,5 @@
 This pop-up is automatically populated by the lines that begin with a pound sign ("#") at the beginning of the vector space file in the /data/ folder.
-The an example format:
+An example format:
 
 &#35; TITLE: English, lemmas, CBOW, 300 dimensions, window 6, subtitle corpus  
 &#35;  
